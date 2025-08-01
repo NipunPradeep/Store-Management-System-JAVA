@@ -1,0 +1,19 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "e:\\JAVA\\mysql-connector-j-9.1.0.jar",
+        "e:\\JAVA\\mysql-connector-j-9.2.0.jar",
+        "e:\\JAVA\\mysql-connector-java-8.0.17.jar",
+        "c:\\Users\\my pc\\Downloads\\poi-5.2.3.jar",
+        "c:\\Users\\my pc\\Downloads\\commons-compress-1.21.jar",
+        "c:\\Users\\my pc\\Downloads\\commons-collections4-4.4.jar",
+        "c:\\Users\\my pc\\Downloads\\xmlbeans-5.1.1.jar",
+        "c:\\Users\\my pc\\Downloads\\poi-ooxml-5.2.3.jar"
+    ],
+    "java.debug.settings.onBuildFailureProceed": true,
+    "cSpell.words": [
+        "XSSF"
+    ]
+}
